@@ -1,15 +1,20 @@
 {
-  "name": "Medival",
-  "short_name": "Medival",
-  "description": "Die offizielle Website des Spiels Medival.",
-  "start_url": "./",
+  "name": "Grenzmitte",
+  "short_name": "Grenzmitte",
+  "description": "Grenzmitte. Ein Spiel in Entwicklung. Download und Fehler melden.",
+  "lang": "de",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#131313",
-  "theme_color": "#171717",
+  "orientation": "portrait",
+  "background_color": "#111111",
+  "theme_color": "#111111",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
